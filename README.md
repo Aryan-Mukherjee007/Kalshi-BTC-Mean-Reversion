@@ -30,7 +30,7 @@ The gap mean-reverts quickly (AR coefficient 0.80, half-life about 3 minutes). H
 
 ## Contents
 
-- IEOR_198_Final_Project.pdf: the full paper
-- paper_snippets.py: the code excerpts printed in the paper
+- Mean_Reversion_in_Kalshi_15-Minute_Bitcoin_Contracts.pdf: the full paper
+- fair_value_and_trading_rules.py: the code excerpts printed in the paper
 
 The full pipeline scripts described in the paper are not in this repository yet.
