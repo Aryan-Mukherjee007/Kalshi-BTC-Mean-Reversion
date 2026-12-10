@@ -2,7 +2,7 @@
 then check whether Coinbase is a good enough stand-in for the settlement index.
 
 Run in Google Colab (paste into one cell). No API keys needed.
-Output: kalshi_btc_minutes.csv (one row per market per minute)
+Output: kalshi_btc_minutes.csv  (one row per market per minute)
         coinbase_minutes.csv    (full BTC series: ts, close, avg)
 """
 import time
