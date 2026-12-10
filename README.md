@@ -30,7 +30,26 @@ The gap mean-reverts quickly (AR coefficient 0.80, half-life about 3 minutes). H
 
 ## Contents
 
-- Mean_Reversion_in_Kalshi_15-Minute_Bitcoin_Contracts.pdf: the full paper
-- fair_value_and_trading_rules.py: the code excerpts printed in the paper
+| File | What it does |
+|---|---|
+| Mean_Reversion_in_Kalshi_15-Minute_Bitcoin_Contracts.pdf | The full paper |
+| step1_get_data.py | Pulls Kalshi markets and Coinbase one-minute candles, and checks Coinbase against settlements |
+| fair_value.py | Prices each contract minute by minute and splits train and test |
+| backtest.py | Fits the AR(1) model and backtests both exits under three cost settings |
+| plots.py | Draws the charts |
+| paper_stats.py | Computes Brier scores, t-tests and sample facts |
 
-The full pipeline scripts described in the paper are not in this repository yet.
+## Running it
+
+No API keys are needed.
+
+    pip install pandas numpy scipy matplotlib requests
+    python step1_get_data.py
+    python fair_value.py
+    python backtest.py
+    python backtest.py --test
+    python plots.py
+    python plots.py test
+    python paper_stats.py
+
+step1_get_data.py downloads the most recent 21 days, so a new run covers a different period and will not reproduce the paper's numbers exactly. The data used in the paper is not included.
