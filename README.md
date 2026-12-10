@@ -2,8 +2,6 @@
 
 Shashwat Joshi, Anna Liu, Aryan Mukherjee, Nash Wu (December 2026)
 
-IEOR 198 final project.
-
 ## Question
 
 Does exiting when the gap between the Kalshi mid price and a model price closes give better risk-adjusted returns than holding the contract to settlement, after fees, the bid-ask spread and a one-minute delay?
